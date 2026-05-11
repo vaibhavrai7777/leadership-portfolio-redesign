@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leadership Portfolio — Rajan Iyer — March 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=DM+Mono&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1814;
+  --ink-muted: #6b6760;
+  --ink-faint: #b8b5b0;
+  --paper: #faf8f4;
+  --paper-warm: #f3f0e8;
+  --paper-card: #ffffff;
+  --accent: #c5501a;
+  --accent-soft: #f5e8e0;
+  --green: #2d6a4f;
+  --green-soft: #e8f4ec;
+  --amber: #b45309;
+  --amber-soft: #fef3cd;
+  --border: #e8e4dc;
+  --shadow: 0 1px 3px rgba(26,24,20,0.06), 0 4px 16px rgba(26,24,20,0.04);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+/* ── TOP STRIP ── */
+.top-strip {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 10px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  font-family: 'DM Mono', monospace;
+}
+.top-strip .uid { color: var(--accent); font-weight: 500; }
+
+/* ── HERO ── */
+.hero {
+  padding: 60px 40px 48px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+.avatar {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  border: 2px solid var(--accent);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px;
+  font-family: 'DM Serif Display', serif;
+  color: var(--accent);
+  font-weight: 400;
+  flex-shrink: 0;
+}
+.hero-identity h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.2;
+}
+.hero-identity .role {
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+.hero-signal {
+  font-family: 'DM Serif Display', serif;
+  font-size: 36px;
+  line-height: 1.25;
+  color: var(--ink);
+  margin-bottom: 16px;
+  font-style: italic;
+}
+.hero-signal em { color: var(--accent); font-style: normal; }
+.hero-pills {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.pill {
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-family: 'DM Mono', monospace;
+  letter-spacing: 0.03em;
+}
+.pill-green { background: var(--green-soft); color: var(--green); border: 1px solid #a8d5bc; }
+.pill-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #f6c95c; }
+.pill-neutral { background: var(--paper-warm); color: var(--ink-muted); border: 1px solid var(--border); }
+.score-ring-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  background: var(--paper-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  max-width: 480px;
+}
+.score-ring {
+  position: relative;
+  width: 64px; height: 64px;
+  flex-shrink: 0;
+}
+.score-ring svg { transform: rotate(-90deg); }
+.score-ring .score-num {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'DM Serif Display', serif;
+  font-size: 20px;
+  color: var(--ink);
+}
+.score-detail h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+.score-detail p { font-size: 13px; color: var(--ink-muted); }
+.score-up { color: var(--green); font-weight: 500; }
+
+/* ── LAYOUT ── */
+.page { max-width: 860px; margin: 0 auto; padding: 0 40px 80px; }
+.section { margin-bottom: 40px; }
+.section-label {
+  font-size: 10px;
+  font-family: 'DM Mono', monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 6px;
+}
+.section-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+.card {
+  background: var(--paper-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+.narrative {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--ink);
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+.divider { border: none; border-top: 1px solid var(--border); margin: 20px 0; }
+
+/* ── CONTRIBUTION ── */
+.contrib-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.stat-box {
+  text-align: center;
+  padding: 16px 8px;
+  background: var(--paper-warm);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.stat-box .num {
+  font-family: 'DM Serif Display', serif;
+  font-size: 28px;
+  color: var(--ink);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.stat-box .num.accent { color: var(--accent); }
+.stat-box .lbl { font-size: 11px; color: var(--ink-muted); font-family: 'DM Mono', monospace; letter-spacing: 0.05em; }
+.ip-list { display: flex; flex-direction: column; gap: 8px; }
+.ip-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 12px;
+  background: var(--paper-warm);
+  border-radius: 8px;
+  border-left: 3px solid var(--accent);
+}
+.ip-item .ip-dot {
+  font-size: 11px;
+  font-family: 'DM Mono', monospace;
+  color: var(--accent);
+  margin-top: 2px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.ip-item .ip-text { font-size: 13px; color: var(--ink); line-height: 1.5; }
+
+/* ── CAPABILITY ── */
+.axis-grid { display: flex; flex-direction: column; gap: 14px; }
+.axis-row { display: flex; align-items: center; gap: 14px; }
+.axis-label { font-size: 13px; color: var(--ink); width: 140px; flex-shrink: 0; }
+.axis-bar-wrap { flex: 1; height: 10px; background: var(--paper-warm); border-radius: 6px; overflow: visible; position: relative; }
+.axis-bar { height: 10px; border-radius: 6px; transition: width 0.8s ease; }
+.axis-bar.good { background: var(--green); }
+.axis-bar.warn { background: var(--amber); }
+.axis-bar.miss { background: #d97070; }
+.threshold-line {
+  position: absolute;
+  top: -4px;
+  width: 2px;
+  height: 18px;
+  background: var(--ink-muted);
+  border-radius: 1px;
+}
+.threshold-label {
+  position: absolute;
+  top: -20px;
+  font-size: 9px;
+  font-family: 'DM Mono', monospace;
+  color: var(--ink-faint);
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+.axis-score { font-size: 13px; font-family: 'DM Mono', monospace; color: var(--ink-muted); width: 32px; text-align: right; }
+
+/* ── KPI ── */
+.kpi-grid { display: flex; flex-direction: column; gap: 10px; }
+.kpi-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  background: var(--paper-warm);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.kpi-status-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.kpi-status-dot.hit { background: var(--green); }
+.kpi-status-dot.miss { background: #d97070; }
+.kpi-name { flex: 1; font-size: 13px; color: var(--ink); }
+.kpi-nums { font-size: 12px; font-family: 'DM Mono', monospace; color: var(--ink-muted); white-space: nowrap; }
+.kpi-nums .actual { font-weight: 500; }
+.kpi-nums .actual.hit { color: var(--green); }
+.kpi-nums .actual.miss { color: #d97070; }
+.kpi-verify { font-size: 10px; color: var(--ink-faint); margin-left: 8px; }
+
+/* ── CONSTRAINTS ── */
+.constraint-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 16px 20px;
+  background: var(--paper-warm);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  user-select: none;
+  transition: background 0.15s;
+}
+.constraint-toggle:hover { background: #ede9df; }
+.constraint-toggle-left { display: flex; align-items: center; gap: 12px; }
+.constraint-toggle-label { font-size: 14px; font-weight: 500; color: var(--ink); }
+.constraint-toggle-sub { font-size: 12px; color: var(--ink-muted); }
+.constraint-toggle-icon { font-size: 18px; color: var(--ink-muted); transition: transform 0.2s; }
+.constraint-toggle-icon.open { transform: rotate(90deg); }
+.constraint-body { display: none; margin-top: 12px; }
+.constraint-body.open { display: block; }
+.constraint-summary-row { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+.cst-stat { padding: 10px 16px; background: var(--paper-card); border: 1px solid var(--border); border-radius: 8px; text-align: center; }
+.cst-stat .n { font-family: 'DM Serif Display', serif; font-size: 22px; color: var(--ink); }
+.cst-stat .l { font-size: 11px; color: var(--ink-muted); font-family: 'DM Mono', monospace; }
+.cst-list { display: flex; flex-direction: column; gap: 8px; }
+.cst-item { padding: 10px 14px; border-radius: 8px; border-left: 3px solid; font-size: 13px; line-height: 1.5; }
+.cst-item.resolved { background: var(--green-soft); border-left-color: var(--green); color: #1d4a35; }
+.cst-item.open { background: #fef2f2; border-left-color: #d97070; color: #7a2020; }
+.cst-item .cst-tag { font-size: 10px; font-family: 'DM Mono', monospace; opacity: 0.7; margin-bottom: 3px; }
+
+/* ── TRAJECTORY ── */
+.runway { position: relative; padding: 32px 0 20px; margin-bottom: 20px; }
+.runway-line {
+  position: absolute;
+  top: 50px;
+  left: 0; right: 0;
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+}
+.runway-progress {
+  position: absolute;
+  top: 50px;
+  left: 0;
+  width: 36%;
+  height: 3px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+.runway-nodes { display: flex; justify-content: space-between; position: relative; z-index: 1; }
+.runway-node { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.runway-dot {
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: var(--paper);
+}
+.runway-dot.achieved { background: var(--accent); border-color: var(--accent); }
+.runway-dot.current {
+  background: var(--paper-card);
+  border-color: var(--accent);
+  border-width: 3px;
+  box-shadow: 0 0 0 4px var(--accent-soft);
+  width: 18px; height: 18px;
+}
+.runway-dot.projected { background: var(--paper); border-color: var(--ink-faint); border-style: dashed; }
+.runway-level { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--ink-muted); margin-top: 6px; }
+.runway-date { font-size: 10px; color: var(--ink-faint); text-align: center; }
+.gap-cards { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
+.gap-card { display: flex; align-items: center; gap: 12px; padding: 10px 14px; background: var(--amber-soft); border-radius: 8px; border: 1px solid #f6c95c; }
+.gap-card .gap-icon { font-size: 16px; }
+.gap-card .gap-text { font-size: 13px; color: var(--amber); }
+
+/* ── FOOTER ── */
+.portfolio-footer {
+  text-align: center;
+  padding: 24px 40px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--ink-faint);
+  font-family: 'DM Mono', monospace;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.section { animation: fadeUp 0.5s ease both; }
+.section:nth-child(1) { animation-delay: 0.05s; }
+.section:nth-child(2) { animation-delay: 0.1s; }
+.section:nth-child(3) { animation-delay: 0.15s; }
+.section:nth-child(4) { animation-delay: 0.2s; }
+.section:nth-child(5) { animation-delay: 0.25s; }
+.section:nth-child(6) { animation-delay: 0.3s; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 600px) {
+  .hero, .page { padding-left: 20px; padding-right: 20px; }
+  .contrib-stats { grid-template-columns: repeat(2, 1fr); }
+  .hero-signal { font-size: 26px; }
+  .axis-label { width: 100px; font-size: 12px; }
+  .top-strip { padding: 10px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOP STRIP -->
+<div class="top-strip">
+  <span>PDGMS · LEADERSHIP PORTFOLIO</span>
+  <span class="uid">PDGMS-EMP-00512</span>
+  <span>PF-2026-03-00512</span>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-meta">
+    <div class="avatar">RI</div>
+    <div class="hero-identity">
+      <h1>Rajan Iyer</h1>
+      <div class="role">Production Planning Lead — Sterile Injectables · Vayura Lifesciences · Facility 3 Commercialization</div>
+    </div>
+  </div>
+
+  <div class="hero-signal">
+    <em>Strongest month yet</em> — breakthrough on Facility 3 validation, tracking ahead for V3.
+  </div>
+
+  <div class="hero-pills">
+    <span class="pill pill-green">Ahead of plan</span>
+    <span class="pill pill-green">V2 → V3 track</span>
+    <span class="pill pill-amber">Framework gap</span>
+    <span class="pill pill-neutral">March 2026 · 19 months tenure</span>
+  </div>
+
+  <div class="score-ring-row">
+    <div class="score-ring">
+      <svg width="64" height="64" viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="26" fill="none" stroke="#e8e4dc" stroke-width="6"/>
+        <circle cx="32" cy="32" r="26" fill="none" stroke="#c5501a" stroke-width="6"
+          stroke-dasharray="163" stroke-dashoffset="47" stroke-linecap="round"/>
+      </svg>
+      <span class="score-num">71</span>
+    </div>
+    <div class="score-detail">
+      <h3>Composite score <span class="score-up">↑ +7 from last month</span></h3>
+      <p>Delivery and engagement above V3 threshold · Framework growth needed</p>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE BODY -->
+<div class="page">
+
+  <!-- SECTION 2: CONTRIBUTION -->
+  <div class="section">
+    <div class="section-label">What I shipped</div>
+    <div class="section-title">Contribution highlights</div>
+    <div class="card">
+      <p class="narrative">Rajan shipped 16 of 20 deliverables — his highest completion rate since the Facility 3 program launched. The process validation protocol was the critical win: it had been cycling between regulatory affairs and QA since December, and Rajan broke the logjam by organising a joint review session with both teams instead of sequential sign-offs. He created 7 original work items this month, including the deviation investigation SOP that the Head of Quality has now mandated as the standard across all three manufacturing facilities.</p>
+
+      <div class="contrib-stats">
+        <div class="stat-box">
+          <div class="num accent">16</div>
+          <div class="lbl">delivered</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">2</div>
+          <div class="lbl">in progress</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">1</div>
+          <div class="lbl">awaiting review</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">7</div>
+          <div class="lbl">original work</div>
+        </div>
+      </div>
+
+      <div style="font-size:12px; color:var(--ink-muted); font-family:'DM Mono',monospace; margin-bottom:12px; letter-spacing:0.04em;">ORIGINAL WORK THIS MONTH</div>
+      <div class="ip-list">
+        <div class="ip-item">
+          <span class="ip-dot">#1847</span>
+          <span class="ip-text">Process validation protocol — lyophilized injectable line (3 product families, 12 SKUs)</span>
+        </div>
+        <div class="ip-item">
+          <span class="ip-dot">#1862</span>
+          <span class="ip-text">Batch record template — sterile fill-finish operations with in-process control checkpoints</span>
+        </div>
+        <div class="ip-item">
+          <span class="ip-dot">#1879</span>
+          <span class="ip-text">Deviation investigation SOP — root cause analysis workflow for OOS results in sterile manufacturing</span>
+        </div>
+        <div class="ip-item">
+          <span class="ip-dot">#1893</span>
+          <span class="ip-text">Equipment qualification matrix — IQ/OQ/PQ status tracker for 14 critical equipment items in Facility 3</span>
+        </div>
+        <div class="ip-item">
+          <span class="ip-dot">#1905</span>
+          <span class="ip-text">Environmental monitoring trend analysis — 6-month particulate and viable data for Grade A/B cleanrooms</span>
+        </div>
+        <div class="ip-item">
+          <span class="ip-dot">#1924</span>
+          <span class="ip-text">Yield optimisation report — identified 8% fill-weight variance in vial line 2, proposed nozzle recalibration</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 3: CAPABILITY -->
+  <div class="section">
+    <div class="section-label">How I'm developing</div>
+    <div class="section-title">Capability growth</div>
+    <div class="card">
+      <p class="narrative">Delivery (80) and engagement (85) are Rajan's strongest areas — he ships consistently and participates in every organisational ritual. Original work (74) has been climbing steadily since he started creating reusable SOPs and templates that other teams adopt. The gap is in framework application (52) and process adoption (58), both below the 60 threshold. Rajan tends to solve production problems through direct technical troubleshooting rather than applying structured diagnostic frameworks — effective for immediate fixes, but root causes sometimes recur.</p>
+
+      <div style="margin-bottom: 20px; font-size:11px; color:var(--ink-faint); font-family:'DM Mono',monospace; letter-spacing:0.04em;">
+        Threshold marker at 60 = minimum for V3 eligibility
+      </div>
+
+      <div class="axis-grid">
+        <div class="axis-row">
+          <div class="axis-label">Delivery</div>
+          <div class="axis-bar-wrap">
+            <div class="axis-bar good" style="width:80%"></div>
+            <div class="threshold-line" style="left:60%">
+              <div class="threshold-label">V3 min</div>
+            </div>
+          </div>
+          <div class="axis-score">80</div>
+        </div>
+        <div class="axis-row">
+          <div class="axis-label">Engagement</div>
+          <div class="axis-bar-wrap">
+            <div class="axis-bar good" style="width:85%"></div>
+            <div class="threshold-line" style="left:60%"></div>
+          </div>
+          <div class="axis-score">85</div>
+        </div>
+        <div class="axis-row">
+          <div class="axis-label">Original work</div>
+          <div class="axis-bar-wrap">
+            <div class="axis-bar good" style="width:74%"></div>
+            <div class="threshold-line" style="left:60%"></div>
+          </div>
+          <div class="axis-score">74</div>
+        </div>
+        <div class="axis-row">
+          <div class="axis-label">KPI impact</div>
+          <div class="axis-bar-wrap">
+            <div class="axis-bar good" style="width:68%"></div>
+            <div class="threshold-line" style="left:60%"></div>
+          </div>
+          <div class="axis-score">68</div>
+        </div>
+        <div class="axis-row">
+          <div class="axis-label">Process adoption</div>
+          <div class="axis-bar-wrap">
+            <div class="axis-bar warn" style="width:58%"></div>
+            <div class="threshold-line" style="left:60%"></div>
+          </div>
+          <div class="axis-score">58</div>
+        </div>
+        <div class="axis-row">
+          <div class="axis-label">Framework use</div>
+          <div class="axis-bar-wrap">
+            <div class="axis-bar miss" style="width:52%"></div>
+            <div class="threshold-line" style="left:60%"></div>
+          </div>
+          <div class="axis-score">52</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 4: KPI -->
+  <div class="section">
+    <div class="section-label">Did I hit my targets</div>
+    <div class="section-title">KPI impact</div>
+    <div class="card">
+      <p class="narrative">Hit 3 of 5 KPI targets. Equipment qualifications (10 vs 8 target) and SOP approvals (7 vs 5) both overperformed — Rajan front-loaded qualification work to clear the path for commercial batches in Q2. Batch success rate came in at 88% vs 92% target — two batches failed due to a particulate excursion in Cleanroom 3B that took 11 days to investigate and resolve. Deviation closure rate (78% vs 90%) was the biggest miss: 4 deviations from January are still open pending root cause confirmation from the contract testing lab.</p>
+
+      <div class="kpi-grid">
+        <div class="kpi-row">
+          <div class="kpi-status-dot hit"></div>
+          <div class="kpi-name">Equipment qualifications completed</div>
+          <div class="kpi-nums">
+            <span class="actual hit">10</span> / 8 items
+          </div>
+          <div class="kpi-verify">✓ verified</div>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi-status-dot hit"></div>
+          <div class="kpi-name">SOPs drafted and approved</div>
+          <div class="kpi-nums">
+            <span class="actual hit">7</span> / 5 docs
+          </div>
+          <div class="kpi-verify">✓ verified</div>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi-status-dot hit"></div>
+          <div class="kpi-name">Operator training batches completed</div>
+          <div class="kpi-nums">
+            <span class="actual hit">4</span> / 4 batches
+          </div>
+          <div class="kpi-verify">pending</div>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi-status-dot miss"></div>
+          <div class="kpi-name">Batch success rate</div>
+          <div class="kpi-nums">
+            <span class="actual miss">88%</span> / 92%
+          </div>
+          <div class="kpi-verify">✓ verified</div>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi-status-dot miss"></div>
+          <div class="kpi-name">Deviation closure rate</div>
+          <div class="kpi-nums">
+            <span class="actual miss">78%</span> / 90%
+          </div>
+          <div class="kpi-verify">pending</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 5: CONSTRAINTS (collapsed) -->
+  <div class="section">
+    <div class="section-label">What blocked me</div>
+    <div class="section-title">Blockers &amp; constraints</div>
+
+    <div class="constraint-toggle" onclick="toggleConstraints()">
+      <div class="constraint-toggle-left">
+        <div>
+          <div class="constraint-toggle-label">8 blockers raised this month</div>
+          <div class="constraint-toggle-sub">5 resolved · 3 open · Tap to expand</div>
+        </div>
+      </div>
+      <span class="constraint-toggle-icon" id="cst-icon">▶</span>
+    </div>
+
+    <div class="constraint-body" id="cst-body">
+      <div class="card">
+        <p class="narrative">8 constraints raised, 5 resolved. Two patterns dominate: external dependencies (contract lab turnaround, vendor lead times) and approval bottlenecks (regulatory review cycles). The HEPA filter delay was the costliest — 2 failed batches and 11 days of investigation. Rajan resolved the regulatory review bottleneck by switching from sequential to joint review sessions — now saves 3 weeks per protocol. The second shift supervisor vacancy is the most persistent constraint: single-shift operation since February is capping throughput at 60% of Facility 3 capacity.</p>
+
+        <div class="constraint-summary-row">
+          <div class="cst-stat">
+            <div class="n">8</div>
+            <div class="l">raised</div>
+          </div>
+          <div class="cst-stat">
+            <div class="n" style="color:var(--green)">5</div>
+            <div class="l">resolved</div>
+          </div>
+          <div class="cst-stat">
+            <div class="n" style="color:#d97070">3</div>
+            <div class="l">still open</div>
+          </div>
+        </div>
+
+        <div class="cst-list">
+          <div class="cst-item resolved">
+            <div class="cst-tag">RESOLVED · assumptions</div>
+            HEPA filter replacement for Cleanroom 3B delayed — vendor lead time 6 weeks, 2 batches failed during wait
+          </div>
+          <div class="cst-item resolved">
+            <div class="cst-tag">RESOLVED · permissions</div>
+            Regulatory affairs sequential review cycle adding 3 weeks to every protocol approval — fixed with joint review
+          </div>
+          <div class="cst-item resolved">
+            <div class="cst-tag">RESOLVED · assumptions</div>
+            Facility 3 compressed air system assumed qualified — discovered DQ/IQ incomplete during batch review
+          </div>
+          <div class="cst-item open">
+            <div class="cst-tag">OPEN · external support</div>
+            Contract testing lab turnaround on deviation root cause — 4 open deviations waiting 18+ days for results
+          </div>
+          <div class="cst-item open">
+            <div class="cst-tag">OPEN · talent</div>
+            Second shift supervisor vacancy — production planning limited to single shift since February, capping throughput at 60%
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 6: CAREER TRAJECTORY -->
+  <div class="section">
+    <div class="section-label">Where I'm headed</div>
+    <div class="section-title">Career trajectory</div>
+    <div class="card">
+      <p class="narrative">Rajan is tracking ahead of plan for V3 (Program Lead) — projected February 2027, nearly 3 months ahead of the planned May 2027 target. His delivery and original work scores already exceed V3 thresholds, which is unusual for someone 5 months into V2. The gap is capability: framework application (52) and process adoption (58) both below the 60 minimum. If he consciously applies and documents structured frameworks in his daily work over the next 3–4 months, he'll be eligible well ahead of schedule.</p>
+
+      <div class="runway">
+        <div class="runway-line"></div>
+        <div class="runway-progress"></div>
+        <div class="runway-nodes">
+          <div class="runway-node">
+            <div class="runway-dot achieved"></div>
+            <div class="runway-level">V1</div>
+            <div class="runway-date">Aug 2024</div>
+          </div>
+          <div class="runway-node">
+            <div class="runway-dot current"></div>
+            <div class="runway-level">V2 ← now</div>
+            <div class="runway-date">Nov 2025</div>
+          </div>
+          <div class="runway-node">
+            <div class="runway-dot projected"></div>
+            <div class="runway-level">V3</div>
+            <div class="runway-date">Feb 2027 projected<br><span style="color:var(--green);font-size:10px;">3 months ahead</span></div>
+          </div>
+          <div class="runway-node">
+            <div class="runway-dot projected"></div>
+            <div class="runway-level">V4</div>
+            <div class="runway-date">Aug 2030</div>
+          </div>
+          <div class="runway-node">
+            <div class="runway-dot projected"></div>
+            <div class="runway-level">V5</div>
+            <div class="runway-date">Aug 2036</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="font-size:12px; color:var(--ink-muted); margin-bottom:12px;">To close the gap to V3 eligibility:</div>
+      <div class="gap-cards">
+        <div class="gap-card">
+          <span class="gap-icon">⚠</span>
+          <span class="gap-text">Framework application score (52) is 8 points below V3 threshold (60)</span>
+        </div>
+        <div class="gap-card">
+          <span class="gap-icon">⚠</span>
+          <span class="gap-text">Process adoption score (58) is 2 points below V3 threshold (60)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="portfolio-footer">
+  Generated automatically on 2 Apr 2026 · PDGMS-EMP-00512 · PF-2026-03-00512 · This document follows the employee permanently
+</div>
+
+<script>
+function toggleConstraints() {
+  const body = document.getElementById('cst-body');
+  const icon = document.getElementById('cst-icon');
+  body.classList.toggle('open');
+  icon.classList.toggle('open');
+  icon.textContent = body.classList.contains('open') ? '▼' : '▶';
+}
+</script>
+
+</body>
+</html>
